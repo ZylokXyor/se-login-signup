@@ -1,0 +1,118 @@
+body, h1, p, form {
+    margin: 0;
+    padding: 0;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Public Sans', Tahoma, Arial, sans-serif;
+    background: rgb(70, 22, 107);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 70px 16px 16px;
+}
+
+.container {
+    background: rgb(238, 178, 17, 0.9) ;
+    padding: 35px 38px;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    color: #010101;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 11px 12px;
+    background: #feffff;
+    border: 1px solid #3d4048;
+    border-radius: 4px;
+    color: #000000;
+    font-size: 14px;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: rgb(70, 22, 107);
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 11px;
+    margin-top: 8px;
+    background: rgb(70, 22, 107);
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background: rgb(70, 22, 107);
+}
+
+.bottom-link {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 13px;
+    color: #000000;
+}
+
+.bottom-link a {
+    color: rgb(70, 22, 107);
+    text-decoration: none;
+}
+
+.bottom-link a:hover {
+    text-decoration: underline;
+}
+
+.top-title-bar {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  background: rgb(238, 178, 17, 0.9);
+  color: white;
+  padding: 14px 12px;
+  box-sizing: border-box;
+  text-align: left;
+  box-shadow: 0 2px 6px rgba(0,0,0,.2);
+  position: fixed;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999;
+}
+
+.top-title-bar h1 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
